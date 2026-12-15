@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somal & Her Queens | دوستی کے نام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#e8c77b;--gold2:#fff0bd;--rose:#d99ab0;--ink:#08070c;--glass:rgba(255,255,255,.055)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{min-height:100vh;color:#fff4df;background:radial-gradient(circle at 50% 0,#352039 0,#17101c 38%,#08070c 78%,#030306 100%);font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;pointer-events:none;z-index:0;background:radial-gradient(circle at 15% 25%,rgba(232,199,123,.13),transparent 25%),radial-gradient(circle at 85% 35%,rgba(217,154,176,.13),transparent 26%),radial-gradient(circle at 50% 90%,rgba(119,72,115,.18),transparent 32%);animation:glow 10s ease-in-out infinite alternate}
+@keyframes glow{to{transform:scale(1.12) rotate(2deg);opacity:.8}}
+.names-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bg-name{position:absolute;color:rgba(232,199,123,.075);font-family:Georgia,serif;font-weight:bold;letter-spacing:5px;white-space:nowrap;transform:rotate(-24deg);text-shadow:0 0 25px rgba(232,199,123,.08);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(28px,-22px) rotate(-19deg)}}
+.spark{position:fixed;color:rgba(255,224,159,.35);font-size:18px;pointer-events:none;z-index:1;animation:float 11s linear infinite}
+@keyframes float{0%{transform:translateY(105vh) rotate(0);opacity:0}20%{opacity:1}100%{transform:translateY(-15vh) rotate(300deg);opacity:0}}
+.container{width:min(1100px,92%);margin:auto;position:relative;z-index:2}
+header{text-align:center;padding:65px 12px 25px}
+.crown{font-size:48px;filter:drop-shadow(0 0 18px rgba(232,199,123,.55))}
+.eyebrow{color:var(--gold);font-family:Georgia,serif;letter-spacing:5px;font-size:12px;margin-top:12px}
+h1{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(38px,8vw,72px);color:var(--gold2);text-shadow:0 0 12px rgba(232,199,123,.3),0 0 35px rgba(232,199,123,.17);margin-top:8px}
+.subtitle{color:#e7c9d4;font-size:20px;margin-top:8px;line-height:2}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:25px auto 38px}
+nav button{border:1px solid rgba(232,199,123,.4);background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.02));color:#ffedc5;padding:10px 17px;border-radius:18px;cursor:pointer;font:inherit;font-size:16px;backdrop-filter:blur(10px);transition:.3s}
+nav button:hover,nav button.active{background:linear-gradient(135deg,#d8b66b,#9c7540);color:#160f13;box-shadow:0 0 22px rgba(232,199,123,.3);transform:translateY(-2px)}
+.page{display:none;animation:pageIn .5s ease}.page.active{display:block}
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.card{background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.022));border:1px solid rgba(232,199,123,.25);border-radius:30px;padding:28px;margin-bottom:24px;box-shadow:0 22px 70px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(13px)}
+.section-title{color:var(--gold2);font-family:"Noto Nastaliq Urdu",serif;font-size:30px;text-align:center;margin-bottom:14px}
+.section-title:before{content:"✧  ";color:var(--gold)}.section-title:after{content:"  ✧";color:var(--gold)}
+.gold-line{width:110px;height:2px;margin:12px auto 24px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.hero{text-align:center;padding:35px 16px}
+.hero h2{font-size:clamp(25px,5vw,37px);color:var(--gold2);margin-bottom:14px}
+.hero p{font-size:20px;line-height:2.2;color:#f2dce3}
+.name-grid,.poetry-grid,.memory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.name-card{padding:24px 15px;text-align:center;border:1px solid rgba(232,199,123,.35);border-radius:22px;background:linear-gradient(145deg,rgba(232,199,123,.12),rgba(0,0,0,.2));transition:.3s}
+.name-card:hover,.poetry:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(232,199,123,.12);border-color:var(--gold)}
+.name-card strong{display:block;font: bold 25px Georgia,serif;letter-spacing:3px;color:var(--gold2);text-shadow:0 0 16px rgba(232,199,123,.2);direction:ltr}
+.name-card span{display:block;color:#e9cbd5;margin-top:8px;font-size:17px}
+.poetry{padding:22px;min-height:150px;border-radius:23px;background:rgba(0,0,0,.24);border:1px solid rgba(232,199,123,.2);display:flex;align-items:center;justify-content:center;text-align:center;color:#ffefd9;line-height:2.15;font-size:19px;transition:.3s;position:relative;overflow:hidden}
+.poetry:after{content:"✧";position:absolute;top:5px;left:12px;color:rgba(232,199,123,.45);font-size:20px}
+.letter{background:linear-gradient(145deg,rgba(95,54,75,.25),rgba(10,7,13,.5));border:1px solid rgba(232,199,123,.28);padding:28px;border-radius:20px;line-height:2.5;font-size:20px;color:#ffebdd}
+.signature{text-align:left;color:var(--gold2);margin-top:22px;font-size:23px}
+.memory{min-height:135px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;border-radius:20px;background:linear-gradient(145deg,rgba(232,199,123,.13),rgba(0,0,0,.3));border:1px solid rgba(232,199,123,.2);color:#ffebd7;font-size:19px;line-height:2}
+button.action{display:block;margin:18px auto 0;border:1px solid rgba(255,255,255,.25);padding:13px 25px;border-radius:40px;background:linear-gradient(135deg,#f3d994,#ad8148);color:#1b1210;font:inherit;font-size:18px;cursor:pointer;box-shadow:0 0 25px rgba(232,199,123,.2);transition:.25s}
+button.action:hover{transform:scale(1.05)}
+.love-message{text-align:center;min-height:75px;display:grid;place-items:center;font-size:24px;color:var(--gold2);line-height:2}
+footer{text-align:center;padding:42px 12px;color:#bda9a8;font-size:15px;line-height:2}
+footer strong{color:var(--gold2)}
+.float-heart{position:fixed;pointer-events:none;z-index:10;font-size:24px;animation:rise 2.2s ease forwards}
+@keyframes rise{to{transform:translate(var(--x),-220px) rotate(25deg) scale(1.5);opacity:0}}
+@media(max-width:600px){header{padding-top:42px}.card{padding:19px}.poetry{font-size:17px}nav button{font-size:14px;padding:8px 12px}}
+</style>
+</head>
+<body>
+<div class="names-bg" aria-hidden="true">
+ <div class="bg-name" style="top:9%;left:-3%;font-size:clamp(32px,8vw,90px)">KHANI</div>
+ <div class="bg-name" style="top:28%;right:-4%;font-size:clamp(30px,7vw,78px);animation-delay:-4s">ANAYA</div>
+ <div class="bg-name" style="top:51%;left:3%;font-size:clamp(34px,8vw,88px);animation-delay:-8s">RUHI</div>
+ <div class="bg-name" style="top:70%;right:0;font-size:clamp(34px,8vw,88px);animation-delay:-2s">NOOR</div>
+ <div class="bg-name" style="top:87%;left:20%;font-size:clamp(34px,8vw,88px);animation-delay:-6s">KAYA</div>
+</div>
+<div class="spark" style="left:8%;animation-delay:1s">✧</div><div class="spark" style="left:29%;animation-delay:4s">✦</div><div class="spark" style="left:66%;animation-delay:2s">✧</div><div class="spark" style="left:89%;animation-delay:6s">✦</div>
+<div class="container">
+<header>
+ <div class="crown">👑</div><div class="eyebrow">A CIRCLE OF FOREVER</div>
+ <h1>دوستی کے نام ایک خوبصورت تحفہ</h1>
+ <p class="subtitle">Somal کی طرف سے اپنی پیاری دوستوں کے لیے ✨</p>
+</header>
+<nav>
+ <button class="nav-btn active" onclick="showPage('home',this)">ہوم ✨</button>
+ <button class="nav-btn" onclick="showPage('queens',this)">میری کوئینز 👑</button>
+ <button class="nav-btn" onclick="showPage('poetry',this)">شاعری 🥀</button>
+ <button class="nav-btn" onclick="showPage('bond',this)">ہماری دوستی 🫶</button>
+ <button class="nav-btn" onclick="showPage('letter',this)">ایک پیارا خط 💌</button>
+ <button class="nav-btn" onclick="showPage('memories',this)">یادیں ✨</button>
+</nav>
+<section id="home" class="page active">
+ <div class="card hero">
+  <h2>کچھ رشتے قسمت سے نہیں، دل سے بنتے ہیں ❤️</h2><div class="gold-line"></div>
+  <p>یہ چھوٹا سا خوبصورت صفحہ میری اُن خاص دوستوں کے نام ہے<br>جن کی موجودگی زندگی کو ہنسی، محبت اور خوبصورت یادوں سے بھر دیتی ہے۔<br><br>تم سب میری زندگی کی الگ الگ چمکتی ہوئی روشنیاں ہو۔<br>ہمیشہ ایسے ہی مسکراتی رہنا، میری پیاری دوستو! 🌷</p>
+ </div>
+ <div class="card"><h2 class="section-title">میری زندگی کی پانچ خوبصورت روشنیاں</h2><div class="name-grid">
+  <div class="name-card"><strong>KHANI</strong><span>اپنی الگ ہی چمک رکھنے والی ✨</span></div>
+  <div class="name-card"><strong>ANAYA</strong><span>خوشیوں کی پیاری وجہ 🌸</span></div>
+  <div class="name-card"><strong>RUHI</strong><span>دل کے قریب ایک خوبصورت نام 💗</span></div>
+  <div class="name-card"><strong>NOOR</strong><span>محفل کی روشنی 🌙</span></div>
+  <div class="name-card"><strong>KAYA</strong><span>دوستی کا خاص رنگ 🦋</span></div>
+ </div></div>
+</section>
+<section id="queens" class="page">
+ <div class="card"><h2 class="section-title">Somal کی پانچ Queens 👑</h2><div class="gold-line"></div><div class="poetry-grid">
+  <div class="poetry">KHANI کے نام — تمہاری ہنسی سے محفل میں بہار آ جاتی ہے، تم جیسی دوست ہر کسی کے نصیب میں کہاں آتی ہے۔</div>
+  <div class="poetry">ANAYA کے نام — تمہاری باتوں میں ایک پیارا سا جادو ہے، تمہاری دوستی میرے لیے خوبصورت تحفہ ہے۔</div>
+  <div class="poetry">RUHI کے نام — کچھ لوگ دل میں گھر کر جاتے ہیں، تم جیسے دوست زندگی کو خاص بنا جاتے ہیں۔</div>
+  <div class="poetry">NOOR کے نام — تم جہاں رہو وہاں اجالا سا رہتا ہے، تمہارا ساتھ ہر لمحہ خوبصورت لگتا ہے۔</div>
+  <div class="poetry">KAYA کے نام — تمہاری شرارتیں اور تمہاری مسکان، دوستی کی کتاب کا سب سے پیارا عنوان۔</div>
+ </div></div>
+</section>
+<section id="poetry" class="page">
+ <div class="card"><h2 class="section-title">دوستی کے نام چند اشعار 🥀</h2><div class="gold-line"></div><div class="poetry-grid">
+  <div class="poetry">دوستی وہ نہیں جو ہر روز ملنے سے ہو،<br>دوستی وہ ہے جو دل میں رہنے سے ہو۔</div>
+  <div class="poetry">ہنسی کے لمحے، شرارتوں کی باتیں،<br>تم دوستوں کے ساتھ حسین ہیں سب راتیں۔</div>
+  <div class="poetry">نہ دولت کی چاہ، نہ شہرت کا خواب،<br>بس تم سب کا ساتھ رہے لاجواب۔</div>
+  <div class="poetry">وقت بدل جائے، موسم بدل جائیں،<br>سچی دوستیاں کبھی نہیں بدل پائیں۔</div>
+  <div class="poetry">کچھ نام دعاؤں میں سجائے رکھتے ہیں،<br>کچھ دوست دل کے قریب بسائے رکھتے ہیں۔</div>
+  <div class="poetry">زندگی کی کتاب میں تم سب وہ باب ہو،<br>جنہیں پڑھ کر چہرے پر آتی مسکان ہو۔</div>
+ </div></div>
+</section>
+<section id="bond" class="page">
+ <div class="card"><h2 class="section-title">ہماری دوستی، ہمارا خوبصورت بندھن 🫶</h2><div class="gold-line"></div><div class="poetry-grid">
+  <div class="poetry">ہم ساتھ ہوں تو عام دن بھی تہوار لگتا ہے، تم سب کے ساتھ ہر لمحہ یادگار لگتا ہے۔</div>
+  <div class="poetry">کبھی ہنسی، کبھی ناراضی، کبھی بے شمار باتیں، یہی تو ہیں دوستی کی سب سے پیاری سوغاتیں۔</div>
+  <div class="poetry">فاصلے چاہے جتنے ہوں، دل قریب رہیں گے، ہماری دوستی کے قصے ہمیشہ زندہ رہیں گے۔</div>
+  <div class="poetry">ایک دوسرے کی طاقت، ایک دوسرے کی مسکان، یہی ہے ہماری دوستی کی اصل پہچان۔</div>
+ </div></div>
+</section>
+<section id="letter" class="page">
+ <div class="card"><h2 class="section-title">میری پیاری دوستوں کے نام خط 💌</h2><div class="gold-line"></div>
+  <div class="letter">میری پیاری KHANI، ANAYA، RUHI، NOOR اور KAYA!<br><br>
+  تم سب میری زندگی کا وہ خوبصورت حصہ ہو جسے میں ہمیشہ سنبھال کر رکھنا چاہتی ہوں۔ تمہارے ساتھ گزرا ہوا ہر لمحہ، ہر ہنسی، ہر شرارت اور ہر چھوٹی سی بات میرے لیے بہت قیمتی ہے۔<br><br>
+  ہو سکتا ہے ہم ہر وقت ساتھ نہ ہوں، مگر میری دعاؤں میں تم سب کے لیے ہمیشہ خوشیاں، کامیابیاں اور سکون شامل رہے گا۔ کبھی خود کو اکیلا مت سمجھنا؛ ایک دوست کے طور پر Somal ہمیشہ تم سب کے لیے نیک خواہشات رکھتی ہے۔<br><br>
+  ہماری دوستی وقت کے ساتھ اور مضبوط ہو، اور ہماری زندگیوں میں ہمیشہ ہنسی کے پھول کھلتے رہیں۔ تم سب بہت خاص ہو! ❤️
+  <div class="signature">ہمیشہ تمہاری دوست،<br>Somal ♡</div></div>
+ </div>
+</section>
+<section id="memories" class="page">
+ <div class="card"><h2 class="section-title">وہ یادیں جو ہمیشہ ساتھ رہیں گی ✨</h2><div class="gold-line"></div><div class="memory-grid">
+  <div class="memory">بے وجہ ہنسنے والے لمحے 😂</div><div class="memory">چھوٹی چھوٹی شرارتیں 💕</div><div class="memory">لمبی لمبی باتیں 🌙</div><div class="memory">ایک دوسرے کا ساتھ 🫶</div><div class="memory">خوبصورت تصویریں اور یادیں 📸</div><div class="memory">وہ راز جو صرف دوست جانتے ہیں 🤫</div>
+ </div><button class="action" onclick="celebrate()">ہماری دوستی کے نام ✨</button><div id="loveMessage" class="love-message"></div></div>
+</section>
+<footer>یہ خوبصورت تحفہ بنایا گیا ہے <strong>Somal</strong> کی طرف سے<br>KHANI • ANAYA • RUHI • NOOR • KAYA<br><strong>دوستی ہمیشہ قائم رہے</strong> ♡</footer>
+</div>
+<script>
+function showPage(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+function celebrate(){const msgs=['تم سب میری زندگی کی چمکتی ہوئی روشنیاں ہو! ✨','دوستی سلامت رہے، ہمیشہ ہنستے مسکراتے رہو! 💛','KHANI • ANAYA • RUHI • NOOR • KAYA — best friends forever! 👑'];document.getElementById('loveMessage').textContent=msgs[Math.floor(Math.random()*msgs.length)];for(let i=0;i<22;i++){setTimeout(()=>{const e=document.createElement('div');e.className='float-heart';e.textContent=['♡','✦','✨','💛','🌸'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.top=(55+Math.random()*35)+'vh';e.style.setProperty('--x',(Math.random()*160-80)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),2300)},i*65)}}
+</script>
+</body>
+</html>
